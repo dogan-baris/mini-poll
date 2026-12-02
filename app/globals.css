@@ -27,6 +27,18 @@ button {
   cursor: pointer;
 }
 
+.bar {
+  height: 12px;
+  background: #e5e5e5;
+  border-radius: 4px;
+}
+
+.bar div {
+  height: 100%;
+  background: #3b6fd8;
+  border-radius: 4px;
+}
+
 .error {
   color: #b00020;
 }
